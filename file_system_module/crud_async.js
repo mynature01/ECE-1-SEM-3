@@ -10,7 +10,6 @@ fs.writeFile("notes.txt", "Hello World", (err)=>{
         return;
     }
     console.log("success")
-
 })
 
 fs.readFile("notes.txt", "utf8", (err, data)=>{
