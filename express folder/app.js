@@ -11,7 +11,7 @@ const readBooks = () => {
     return JSON.parse(fs.readFileSync(FILE, 'utf8'))
 }
 
-const writeBooks = (books) =>{
+const writeBooks = (books) => {
     fs.writeFileSync(FILE, JSON.stringify(books, null, 2))
 }
 
